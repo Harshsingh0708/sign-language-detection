@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyenv/
+*.pyo
+*.pyd
+
+# Virtualenvs
+.venv/
+.venv310/
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Data and models (large files) - don't push dataset or big trained models unless you want LFS
+data/
+models/
+
+# Streamlit cache/logs
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+# Virtual environment folder
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# Folder for saved models
+models/
